@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Weather Widget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="weather-card">
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Search city..." />
+      <button id="searchBtn">🔍</button>
+    </div>
+
+    <div class="header">
+      <h2 id="city">Detecting location...</h2>
+      <p id="date"></p>
+    </div>
+
+    <div class="main-weather">
+      <img id="icon" alt="Weather icon" />
+      <div>
+        <h1 id="temperature"></h1>
+        <p id="description"></p>
+      </div>
+    </div>
+
+    <div id="forecast" class="forecast"></div>
+
+    <p class="footer">Powered by OpenWeather API</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
